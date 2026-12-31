@@ -1,142 +1,70 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Vighnesh Patil — Information Technology student, developer and cybersecurity enthusiast." />
-  <title>Vighnesh Patil | Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">VP</span><span>vighnesh<span class="muted">.dev</span></span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
-        <p class="intro-label">HELLO, I'M</p>
-        <h1>Vighnesh<br><span class="gradient-text">Patil.</span></h1>
-        <h2>IT Student <span class="slash">/</span> Developer <span class="slash">/</span> Cybersecurity Enthusiast</h2>
-        <p class="hero-description">I enjoy turning ideas into useful software, exploring how systems work, and learning by building. Currently pursuing B.Tech in Information Technology at PICT, Pune.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-          <a class="button button-quiet" href="#contact">Get in touch <span>↗</span></a>
-        </div>
-        <div class="hero-meta"><span>BASED IN PUNE, INDIA</span><span class="meta-line"></span><span>2026 — 2030</span></div>
-      </div>
-      <div class="hero-visual" aria-label="Decorative developer graphic">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core-card">
-          <div class="core-top"><span class="window-dots">● ● ●</span><span>developer.json</span></div>
-          <div class="code-lines">
-            <p><span class="code-purple">const</span> developer = {</p>
-            <p class="indent"><span class="code-blue">focus</span>: <span class="code-green">"building"</span>,</p>
-            <p class="indent"><span class="code-blue">learning</span>: [</p>
-            <p class="indent2"><span class="code-green">"software"</span>,</p>
-            <p class="indent2"><span class="code-green">"security"</span>,</p>
-            <p class="indent2"><span class="code-green">"problem-solving"</span></p>
-            <p class="indent">],</p>
-            <p class="indent"><span class="code-blue">status</span>: <span class="code-green">"always curious"</span></p>
-            <p>};</p>
-          </div>
-          <div class="core-footer"><span class="pulse"></span> compiling ideas into reality</div>
-        </div>
-        <div class="float-chip chip-one">⌘ &nbsp; BUILD</div><div class="float-chip chip-two">01 / 04</div>
-        <div class="visual-caption">CURIOSITY → CODE → IMPACT</div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
-
-    <section class="section-wrap section-block" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
-      <div class="about-grid">
-        <p class="about-lead">I’m a first-year Information Technology student at <strong>Pune Institute of Computer Technology (PICT)</strong>.</p>
-        <div class="about-detail"><p>My current focus is strengthening my programming fundamentals, data structures and problem-solving skills. Alongside development, I’m exploring cybersecurity through hands-on challenges and club activities.</p><p>I believe the best way to learn is to build, test, break, improve, and repeat. I’m interested in collaborating on meaningful beginner-friendly projects and learning from experienced developers.</p><div class="about-tags"><span>LEARN BY BUILDING</span><span>STAY CURIOUS</span><span>THINK SECURE</span></div></div>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block" id="skills">
-      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills I'm <span class="gradient-text">developing.</span></h2><p class="section-subtitle">A growing toolkit — I’m continuously practising and improving these areas.</p></div>
-      <div class="skill-grid">
-        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>Programming</h3><p>C++ · C · Python</p><span class="skill-note">Fundamentals & problem solving</span></article>
-        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">▤</div><h3>Development</h3><p>HTML · CSS · JavaScript</p><span class="skill-note">Responsive web foundations</span></article>
-        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">⌁</div><h3>Data</h3><p>SQL</p><span class="skill-note">Learning data handling</span></article>
-        <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">◈</div><h3>Cybersecurity</h3><p>CTF · Linux · Networking</p><span class="skill-note">Hands-on exploration</span></article>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span class="gradient-text">built.</span></h2><p class="section-subtitle">A selection of projects and experiments. More work will be added as I build.</p></div>
-      <div class="project-list">
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">01 — AI / CIVIC TECH</span><span class="project-arrow">↗</span></div>
-          <h3>SAARTHI — Multilingual AI Assistant</h3>
-          <p>A voice and chat assistant designed to help Maharashtra citizens understand government services in Marathi, Hindi, and English, including required documents, fees, and application timelines.</p>
-          <div class="project-tags"><span>Next.js</span><span>React</span><span>FastAPI</span><span>Sarvam AI</span></div>
-          <a class="text-link" href="https://sarvam-ideathon.vercel.app/" target="_blank" rel="noreferrer">View live project ↗</a>
-          <a class="text-link" href="https://github.com/vighneshpatil11/Sarvam-Ideathon" target="_blank" rel="noreferrer">Source code ↗</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">02 — CYBERSECURITY / CRYPTOGRAPHY</span><span class="project-arrow">↗</span></div>
-          <h3>IIDTL — Secure Document Distribution</h3>
-          <p>A document-security platform exploring cryptographic access control, invisible forensic watermarking, and traceability, with online and offline implementations.</p>
-          <div class="project-tags"><span>Python</span><span>Cryptography</span><span>FastAPI</span><span>Document Security</span></div>
-          <a class="text-link" href="https://iidtl-one.vercel.app/" target="_blank" rel="noreferrer">View live project ↗</a>
-          <a class="text-link" href="https://github.com/vighneshpatil11/IIDTL" target="_blank" rel="noreferrer">Source code ↗</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">03 — ANDROID / CAMPUS UTILITY</span><span class="project-arrow">↗</span></div>
-          <h3>PICT Timetable</h3>
-          <p>A repository for Android app releases and updates related to the PICT timetable app, with app assets and downloadable release files.</p>
-          <div class="project-tags"><span>Android</span><span>App Releases</span><span>PICT</span></div>
-          <a class="text-link" href="https://github.com/vighneshpatil11/PICT-Timetable" target="_blank" rel="noreferrer">View repository ↗</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">04 — PYTHON PROJECT</span><span class="project-arrow">↗</span></div>
-          <h3>MeshSOS</h3>
-          <p>A public project in my GitHub portfolio. Explore the repository for its source code and current implementation details.</p>
-          <div class="project-tags"><span>Python</span><span>GitHub Project</span></div>
-          <a class="text-link" href="https://github.com/vighneshpatil11/MeshSOS" target="_blank" rel="noreferrer">View repository ↗</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">05 — HARDWARE / WEB REPOSITORY</span><span class="project-arrow">↗</span></div>
-          <h3>Robotic Arm</h3>
-          <p>A project repository from my GitHub profile. Visit the source to see the implementation and project files.</p>
-          <div class="project-tags"><span>HTML</span><span>GitHub Project</span></div>
-          <a class="text-link" href="https://github.com/vighneshpatil11/Robotic-arm" target="_blank" rel="noreferrer">View repository ↗</a>
-        </article>
-      </div>
-      <p class="tiny-note">Explore the complete <a class="text-link" href="https://github.com/vighneshpatil11?tab=repositories" target="_blank" rel="noreferrer">GitHub profile and all repositories ↗</a>.</p>
-    </section>
-
-    <section class="section-wrap section-block" id="journey">
-      <div class="section-heading"><p class="eyebrow">04 / CURRENT CHAPTER</p><h2>Where I am <span class="gradient-text">now.</span></h2></div>
-      <div class="timeline">
-        <div class="timeline-item"><span class="timeline-date">2026 — 2030</span><div><h3>B.Tech — Information Technology</h3><p>Pune Institute of Computer Technology, Pune</p></div><span class="timeline-mark"></span></div>
-        <div class="timeline-item"><span class="timeline-date">ONGOING</span><div><h3>Building my foundations</h3><p>Practising C++, learning core CS concepts, exploring web development and cybersecurity.</p></div><span class="timeline-mark"></span></div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="section-wrap contact-inner">
-        <p class="eyebrow">05 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2>
-        <p class="contact-copy">I’m open to learning opportunities, project collaborations, and connecting with fellow builders.</p>
-        <div class="contact-actions"><a class="button button-primary" href="mailto:vighneshpatilwork@gmail.com">Send me an email ↗</a><a class="button button-outline" href="https://www.linkedin.com/in/vighnesh-patil-a7b544412/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="button button-outline" href="https://github.com/vighneshpatil11" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-        <div class="contact-bottom"><span>PUNE, INDIA</span><span>DESIGNED & BUILT WITH CURIOSITY</span><a href="#home">BACK TO TOP ↑</a></div>
-      </div>
-    </section>
-  </main>
-  <footer><span>© <span id="year"></span> Vighnesh Patil</span><span>KEEP BUILDING. KEEP LEARNING.</span></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vighnesh Patil | IT student and builder, PICT Pune</title>
+<meta name="description" content="Projects and achievements of Vighnesh Patil, first-year Information Technology student at PICT, Pune."><meta property="og:title" content="Vighnesh Patil, portfolio"><meta property="og:description" content="Seven projects, two competition wins."><meta property="og:type" content="website"><meta property="og:image" content="assets/og.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{--r:#ea3a22;--i:#f4efe8;--m:#aaa4a0}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:#07070a;color:var(--i);font:16px/1.6 Inter,sans-serif;overflow-x:hidden}a{color:inherit}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+h1,h2,h3,b,.big{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95}em{font-style:normal;color:var(--r);display:block}
+nav{position:fixed;top:12px;left:50%;translate:-50%;z-index:5;display:flex;gap:18px;padding:8px 18px;background:#111118e6;border-radius:40px;font-size:13px;white-space:nowrap}nav a{text-decoration:none}
+.hero{height:100svh;min-height:620px;position:relative;overflow:hidden}.big{position:absolute;top:11%;width:100%;text-align:center;font-size:24.5vw;background:linear-gradient(var(--r) 40%,#3a0904);-webkit-background-clip:text;color:transparent}
+.me{position:absolute;bottom:0;left:54%;translate:-50%;height:84%;filter:brightness(.94) contrast(1.05)}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 30% 48% at 54% 68%,#ea3a2240,transparent 100%)}
+.who{position:absolute;left:5vw;bottom:9%;max-width:360px;text-shadow:0 2px 12px #000}h1{font-size:clamp(3.2rem,7vw,6.5rem)}h1 small{display:block;font:600 1.1rem Inter;text-transform:none}.role{font:1.5rem/1.15 Anton;color:var(--r);margin:10px 0}
+.btn{display:inline-block;background:var(--r);padding:10px 20px;text-decoration:none;font-weight:600;margin-top:12px;text-shadow:none}
+section{padding:90px 5vw 90px;max-width:1300px;margin:auto}h2{font-size:clamp(3rem,8vw,6.5rem);margin-bottom:36px}
+.p{display:grid;grid-template-columns:90px 1fr 1fr;gap:28px;padding:48px 0;border-top:1px solid #292930;align-items:center}.p>b{font-size:3rem;color:var(--r);align-self:start}h3{font-size:clamp(2.2rem,4vw,3.6rem)}.s{margin:12px 0;font-size:1.1rem}.st{color:var(--m);font-size:13px}details{margin:12px 0}summary{cursor:pointer;font-weight:600}details p{margin-top:8px;color:var(--m)}.ln a{margin-right:20px;color:var(--r);font-weight:600}
+.shots{display:flex;gap:10px}.shots img{width:32%;height:auto;border-radius:14px;align-self:start}.shots img:nth-child(2){margin-top:36px}
+.flow{display:flex;flex-direction:column;gap:8px}.flow span{border:1px solid #ea3a2266;padding:10px 16px;font-family:Anton;text-transform:uppercase;width:60%;transition:.3s}.flow span:nth-child(2){margin-left:13%}.flow span:nth-child(3){margin-left:26%}.flow span:nth-child(4){margin-left:39%}.p:hover .flow span{background:var(--r)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}.win{border-top:4px solid var(--r);padding-top:16px}.win .n{font:clamp(4rem,11vw,9rem)/1 Anton;color:var(--r)}
+.tape{overflow:hidden;border-block:1px solid #292930;padding:16px 0;white-space:nowrap;font:1.8rem Anton}.tape div{display:inline-block;animation:m 18s linear infinite}@keyframes m{to{translate:-50%}}
+.card{background:var(--r);color:#07070a;padding:30px;font:2.4rem/1.05 Anton;text-transform:uppercase;rotate:2deg;align-self:center}
+.cur{position:fixed;left:0;top:0;z-index:9;pointer-events:none;will-change:translate,opacity}.cur>svg{display:block;margin:-1px 0 0 -1px}.cur span{display:flex;align-items:center;gap:5px;margin:-2px 0 0 12px;padding:3px 8px;border-radius:5px;background:var(--c);color:#0a0a0e;font:600 10px/1.4 'JetBrains Mono',monospace;white-space:nowrap}
+.wait{opacity:0}.box{position:fixed;left:0;top:0;z-index:8;pointer-events:none;border:1px solid #4a9bff;background:#4a9bff14}.box em{position:absolute;left:-1px;bottom:100%;background:#4a9bff;color:#fff;font:10px/1.5 'JetBrains Mono',monospace;padding:0 6px;white-space:nowrap}.box i{position:absolute;width:6px;height:6px;background:#fff;border:1px solid #4a9bff;left:-3px;top:-3px}.box i:nth-of-type(2){left:auto;right:-3px}.box i:nth-of-type(3){top:auto;bottom:-3px}.box i:nth-of-type(4){left:auto;right:-3px;top:auto;bottom:-3px}
+#bar{position:fixed;bottom:12px;left:50%;translate:-50%;z-index:10;background:#0d0d13;border:1px solid #26262f;border-radius:40px;padding:5px 5px 5px 16px;display:flex;gap:12px;align-items:center;font:600 10px 'JetBrains Mono',monospace;text-transform:uppercase;white-space:nowrap}#bar button{font:inherit;text-transform:inherit;background:none;border:0;color:var(--i);cursor:pointer;padding:6px 4px}#bar #stop{background:var(--r);border-radius:30px;padding:8px 14px}#bar b{color:#68d391;font:inherit}#bar[hidden]{display:none}
+@media(max-width:760px){.p{grid-template-columns:1fr;gap:14px}.two{grid-template-columns:1fr}.big{top:13%}.hero:before{background:radial-gradient(ellipse 70% 36% at 50% 48%,#ea3a2240,transparent 100%)}.me{left:50%;height:64%;bottom:28%}.who{bottom:64px;right:5vw}h1{font-size:3rem}.role{font-size:1.2rem}.who .d{display:none}section{padding:64px 6vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+footer{height:70px}.cur.flip span{margin-left:-90px}.kick{color:var(--r);font:600 11px 'JetBrains Mono',monospace;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}
+.stats{position:absolute;right:4vw;bottom:14%;text-align:right}.stats dt{font:3rem/1 Anton;color:var(--r)}.stats dd{font:600 10px 'JetBrains Mono',monospace;text-transform:uppercase;color:var(--m);margin-bottom:18px}@media(max-width:760px){.stats{display:none}}
+#line{position:fixed;left:0;top:0;width:3px;height:100%;background:var(--r);transform-origin:top;transform:scaleY(0);z-index:6}nav a[aria-current]{color:var(--r)}.contacts{border-top:1px solid #292930;max-width:760px}.contacts a{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center;padding:20px 4px;border-bottom:1px solid #292930;text-decoration:none;font-weight:600;overflow-wrap:anywhere;transition:background .2s}.contacts a:hover{background:var(--r)}.contacts small{font:600 10px 'JetBrains Mono',monospace;text-transform:uppercase;color:var(--m)}.contacts a:hover small{color:#fff}.contacts i{font-style:normal}.loc{color:var(--m);margin-top:18px}@media(max-width:760px){.contacts a{grid-template-columns:1fr auto;gap:2px 12px}.contacts small{grid-column:1/-1}}</style></head><body><nav aria-label="Main"><a href="#top">Home</a><a href="#work">Work</a><a href="#wins">Wins</a><a href="#about">About</a><a href="#contact">Contact</a></nav><main id="top">
+<header class="hero"><div class="big" data-b aria-hidden="true">Portfolio</div><img class="me" data-b src="assets/me.webp" alt="Vighnesh Patil in a black blazer and white shirt"><div class="who" data-b><h1><small>Hello, I’m</small>Vighnesh Patil</h1><p class="role">Aspiring software engineer<br>and problem solver</p><p class="d">First-year Information Technology student at PICT, Pune, learning by building.</p><a class="btn" href="#work">See my work</a></div><dl class="stats" data-b><dt>07</dt><dd>Projects</dd><dt>02</dt><dd>Competition wins</dd></dl></header><section id="work"><p class="kick">Selected work</p><h2>Work that<em>ships.</em></h2><article class="p lead"><b>01</b><div><h3>PICT Timetable</h3><p class="s">An Android app for PICT first-year B.Tech students, used by students of PICT.</p><p class="st">v3.1 released</p><details open><summary>Problem, build and stack</summary><p><strong>Problem.</strong> Keeping up with division and lab-batch schedules and changes.</p><p><strong>What I built.</strong> Roll-number setup, live class countdowns, announcements, assignments and five themes. Updates ship as APKs through GitHub.</p><p><strong>Stack.</strong> Android (APK), Firebase live sync</p></details><p class="ln"><a class="" href="https://github.com/vighneshpatil11/PICT-Timetable" target="_blank" rel="noopener">GitHub</a><a class="" href="https://vighneshpatil11.github.io/PICT-Timetable/" target="_blank" rel="noopener">App website</a></p></div><div class="shots"><img loading="lazy" src="assets/tt-timetable.webp" alt="PICT Timetable timetable screen"><img loading="lazy" src="assets/tt-home.webp" alt="PICT Timetable home screen"><img loading="lazy" src="assets/tt-subjects.webp" alt="PICT Timetable subjects screen"></div></article><article class="p "><b>02</b><div><h3>SAARTHI</h3><p class="s">A voice and chat guide to Maharashtra government services in Marathi, Hindi and English.</p><p class="st">Ideathon build</p><details><summary>Problem, build and stack</summary><p><strong>Problem.</strong> Government service information is hard to navigate, especially by reading portals.</p><p><strong>What I built.</strong> A database of 30 services with fees and timelines, speech input and Marathi spoken replies. Built for the Sarvam AI Ideathon 2026.</p><p><strong>Stack.</strong> Next.js, FastAPI, Sarvam Saaras v3, Bulbul v3</p></details><p class="ln"><a class="" href="https://github.com/vighneshpatil11/Sarvam-Ideathon" target="_blank" rel="noopener">GitHub</a><a class="" href="https://sarvam-ideathon.vercel.app" target="_blank" rel="noopener">Live demo</a></p></div><div class="flow"><span>Speak</span><span>Transcribe</span><span>Look up</span><span>Reply aloud</span></div></article><article class="p "><b>03</b><div><h3>DocFortress</h3><p class="s">Encrypted documents for many recipients, with a way to trace whose copy leaked.</p><p class="st">With test suites</p><details><summary>Problem, build and stack</summary><p><strong>Problem.</strong> Encryption alone cannot say which recipient redistributed a decrypted file (SIH PS 26237).</p><p><strong>What I built.</strong> Online and air-gapped desktop versions: a fresh key per copy, per-recipient key wrapping, invisible watermarks and a hash-linked audit log.</p><p><strong>Stack.</strong> Python, AES-256-GCM, X25519, Ed25519, HKDF-SHA256</p></details><p class="ln"><a class="" href="https://github.com/vighneshpatil11/IIDTL" target="_blank" rel="noopener">GitHub</a><a class="" href="https://iidtl-one.vercel.app" target="_blank" rel="noopener">Live demo</a></p></div><div class="flow"><span>Encrypt</span><span>Wrap key</span><span>Watermark</span><span>Trace</span></div></article><article class="p "><b>04</b><div><h3>MeshSOS</h3><p class="s">SOS messages relayed phone to phone when there is no network.</p><p class="st">Prototype, not a deployed network</p><details><summary>Problem, build and stack</summary><p><strong>Problem.</strong> An emergency request has no route out without connectivity.</p><p><strong>What I built.</strong> The published code is the receiving server and a simulator: it decrypts SOS packets from a gateway phone and returns an acknowledgement.</p><p><strong>Stack.</strong> Python, ECDH, AES-GCM</p></details><p class="ln"><a class="" href="https://github.com/vighneshpatil11/MeshSOS" target="_blank" rel="noopener">GitHub</a></p></div><div class="flow"><span>Victim</span><span>Relay</span><span>Gateway</span><span>Server</span></div></article><article class="p "><b>05</b><div><h3>RePlast</h3><p class="s">Photograph plastic waste and get ideas to reuse, upcycle or recycle it.</p><p class="st">Web app</p><details><summary>Problem, build and stack</summary><p><strong>Problem.</strong> Not knowing what a plastic item is or what to do with it.</p><p><strong>What I built.</strong> A scanner for the likely resin code, multi-item project ideas and a text, image and voice assistant.</p><p><strong>Stack.</strong> React, TypeScript, Express, Sarvam AI, Gemini, Firebase</p></details><p class="ln"><a class="" href="https://github.com/vighneshpatil11/RePlast" target="_blank" rel="noopener">GitHub</a><a class="" href="https://replast-one.vercel.app" target="_blank" rel="noopener">Live demo</a></p></div><div class="flow"><span>Scan</span><span>Identify</span><span>Suggest</span><span>Make</span></div></article><article class="p "><b>06</b><div><h3>PICT Canteen</h3><p class="s">Browsing the canteen menu and building an order from your phone.</p><p class="st">Web front end</p><details><summary>Problem, build and stack</summary><p><strong>Problem.</strong> Digitising the college canteen experience.</p><p><strong>What I built.</strong> Menu and weekly views, a cart, favourites and cooking notes that stay in the browser.</p><p><strong>Stack.</strong> React, TypeScript, Vite, Tailwind CSS</p></details><p class="ln"><a class="" href="https://github.com/vighneshpatil11/PICT-Canteen" target="_blank" rel="noopener">GitHub</a><a class="" href="https://pict-canteen-sandy.vercel.app" target="_blank" rel="noopener">Live demo</a></p></div><div class="flow"><span>Menu</span><span>Cart</span><span>Note</span></div></article><article class="p "><b>07</b><div><h3>CTF Website</h3><p class="s">Interfaces for a cybersecurity Capture The Flag event.</p><p class="st">Frontend only</p><details><summary>Problem, build and stack</summary><p><strong>Problem.</strong> Presenting a CTF clearly to players.</p><p><strong>What I built.</strong> Frontend pages only, collected in a showcase repository. There is no scoring or challenge backend.</p><p><strong>Stack.</strong> HTML, CSS, JavaScript</p></details><p class="ln"><a class="" href="https://github.com/vighneshpatil11/ctfsfrontend" target="_blank" rel="noopener">GitHub</a></p></div><div class="flow"><span>Landing</span><span>Challenges</span><span>Dashboard</span></div></article></section><section id="wins"><p class="kick">Track record</p><h2>Competed.<em>Won.</em></h2><div class="two"><div class="win"><p class="n">1st</p><h3>PICT Cybercell CTF</h3><p>FlagHunters 2026, 17 October 2026</p></div><div class="win"><p class="n">Winner</p><h3>Codex competition</h3><p>Conducted by PICT ACM</p></div></div></section>
+<div class="tape" aria-hidden="true"><div>Python / SQL / C / C++ / Git / GitHub / Python / SQL / C / C++ / Git / GitHub / Python / SQL / C / C++ / Git / GitHub / Python / SQL / C / C++ / Git / GitHub / </div></div>
+<section id="about"><p class="kick">About</p><h2>Curious first.<em>Then useful.</em></h2><div class="two"><div><p>I like taking a real problem apart and building something practical around it, from campus tools to voice assistants and document security.</p><h3 style="margin:28px 0 8px">Studied</h3><p>Python, SQL, C, C++, Git, GitHub</p><h3 style="margin:28px 0 8px">Familiar with</h3><p>Other stacks in the projects above: I can follow parts of the code, but not yet write them from scratch.</p><h3 style="margin:28px 0 8px">Cybersecurity club</h3><p>With PICT Cybercell, I contribute to designing challenges for LakshyaCTF.</p></div><p class="card">Be so good they can’t ignore you.</p></div></section>
+<section><p class="kick">Education</p><h2>The path<em>so far.</em></h2><div class="two"><div><h3>PICT, Pune</h3><p>B.Tech Information Technology, 2026–2030</p></div><div><h3>St. Joseph’s Convent Sr. Sec. School</h3><p>Sagar, Madhya Pradesh. CBSE, 2013–2025<br>Class 10: 92.17%. Class 12: 92.20%</p></div></div></section>
+<section id="contact"><p class="kick">Contact</p><h2>Let’s build<em>together.</em></h2><div class="contacts"><a href="mailto:vighneshpatilmail@gmail.com"><small>Email</small>vighneshpatilmail@gmail.com<i aria-hidden="true">↗</i></a><a href="https://github.com/vighneshpatil11" target="_blank" rel="noopener"><small>GitHub</small>vighneshpatil11<i aria-hidden="true">↗</i></a><a href="https://www.linkedin.com/in/vighnesh-patil-a7b544412/" target="_blank" rel="noopener"><small>LinkedIn</small>Vighnesh Patil<i aria-hidden="true">↗</i></a><a href="https://www.instagram.com/vighnesh.pict/" target="_blank" rel="noopener"><small>Instagram</small>@vighnesh.pict<i aria-hidden="true">↗</i></a></div><p class="loc">Pune, Maharashtra, India</p></section></main><footer></footer>
+<div id="bar" hidden><span><b>●</b> <span id="n">0</span> agents live</span><button id="pause" aria-label="Pause agents">❚❚</button><button id="power" aria-pressed="true">⏻ Agents on</button><button id="stop">■ Stop</button></div>
+<script>
+(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const D=document,$=i=>D.getElementById(i),bar=$('bar');let on=false,paused=false,A=[];
+const N='Typeset,Palette,Layout,Motion,Deploy,Copy,Index,Reflow,Boost,Render,Grid,Lint'.split(','),C='#63b3ed,#f6e05e,#4fd1c5,#f687b3,#f6ad55,#76e4f7,#b794f4,#68d391,#90cdf4,#fc8181,#d6bcfa,#cbd5e0'.split(',');
+const T=[...D.querySelectorAll('[data-b],h2,.p h3,.p .s,.shots,.flow,.two>*,#contact>p')];
+const ease=p=>(1-Math.cos(Math.PI*p))/2,cl=p=>Math.max(0,Math.min(1,p)),mix=(a,b,p)=>a+(b-a)*p;
+let tasks=[],raf=0,last=0;const count=()=>$('n').textContent=tasks.filter(t=>t.a).length;
+function finish(t){t.el.classList.remove('wait');t.el.style.clipPath='';t.a&&t.a.remove();t.b&&t.b.remove();t.done=1}
+function spawn(t){const i=A.find(i=>!tasks.some(o=>o.a&&!o.done&&o.i===i));if(i===undefined)return;t.i=i;
+ const a=D.createElement('div');a.className='cur';a.setAttribute('aria-hidden','true');a.style.setProperty('--c',C[i]);
+ a.innerHTML=`<svg width="14" height="15"><path d="M1 1l11 5-5 2-2 5z" fill="${C[i]}" stroke="#000"/></svg><span><svg width="10" height="9"><rect y="1" width="10" height="8" rx="2" fill="#0a0a0e"/><path d="M3 4v2M7 4v2" stroke="${C[i]}" stroke-width="1.5"/></svg>${N[i]}</span>`;
+ const b=D.createElement('div');b.className='box';b.innerHTML='<em></em><i></i><i></i><i></i><i></i>';b.style.opacity=0;a.style.opacity=0;D.body.append(b,a);
+ const r=t.el.getBoundingClientRect();t.sx=r.left+r.width/2<innerWidth/2?-90:innerWidth+20;t.sy=r.top+40;t.a=a;t.b=b}
+function frame(now){const dt=Math.min(now-(last||now),50);last=now;
+ if(!paused)for(const t of tasks){const r=t.el.getBoundingClientRect();
+  if(r.bottom<0){finish(t);continue}
+  if(!t.a){if((t.delay-=dt)>0)continue;spawn(t);if(!t.a)continue}
+  t.t+=dt;const fly=ease(cl(t.t/750)),drag=ease(cl((t.t-850)/1100)),out=ease(cl((t.t-2150)/550)),w=r.width*drag,h=r.height*drag;
+  const x=(t.t<850?mix(t.sx,r.left,fly):r.left+w)+out*40,y=(t.t<850?mix(t.sy,r.top,fly)-Math.sin(Math.PI*fly)*36:r.top+h)+out*28;
+  t.a.style.translate=`${Math.min(x,innerWidth-2)}px ${Math.min(y,innerHeight-2)}px`;
+  t.a.classList.toggle('flip',x>innerWidth-100);t.a.style.opacity=1-out;
+  if(t.t>=850){t.el.classList.remove('wait');t.el.style.clipPath=drag<1?`inset(0 ${r.width-w}px ${r.height-h}px 0)`:'';
+   t.b.style.cssText=`translate:${r.left}px ${r.top}px;width:${w}px;height:${h}px;opacity:${1-out}`;
+   t.b.firstChild.textContent=`${N[t.i]} ${Math.round(w)} × ${Math.round(h)}`}
+  if(out===1)finish(t)}
+ tasks=tasks.filter(t=>!t.done);count();if(tasks.length)raf=requestAnimationFrame(frame);else raf=last=0}
+function check(){if(!on)return;let k=0;
+ for(const el of T){if(!el.classList.contains('wait')||tasks.some(t=>t.el===el))continue;const r=el.getBoundingClientRect();
+  if(r.bottom<0)el.classList.remove('wait');else if(r.top<innerHeight-30)tasks.push({el,t:0,delay:320*k++})}
+ if(tasks.length&&!raf)raf=requestAnimationFrame(frame)}
+function start(){on=true;paused=false;bar.hidden=false;$('pause').textContent='❚❚';A=[...N.keys()].slice(0,innerWidth<760?3:6);
+ T.forEach(e=>{if(!e.dataset.seen||e.getBoundingClientRect().top>=innerHeight)e.classList.add('wait');e.dataset.seen=1});check()}
+function stop(){on=false;cancelAnimationFrame(raf);raf=last=0;tasks.forEach(finish);tasks=[];T.forEach(e=>e.classList.remove('wait'));count();power()}
+function power(){$('power').textContent='⏻ Agents '+(on?'on':'off');$('power').setAttribute('aria-pressed',on)}
+addEventListener('scroll',check,{passive:true});addEventListener('resize',check);
+$('stop').onclick=stop;$('power').onclick=()=>{if(on)stop();else{start();power()}};
+$('pause').onclick=()=>{if(!on)return;paused=!paused;$('pause').textContent=paused?'▶':'❚❚';$('pause').setAttribute('aria-label',paused?'Resume agents':'Pause agents');if(!paused)check();};
+start()})();
+</script><div id="line" aria-hidden="true"></div><script>(()=>{const L=[...document.querySelectorAll('nav a')],f=()=>{document.getElementById('line').style.transform=`scaleY(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`;let c=L[0];L.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight/2)c=a});L.forEach(a=>a===c?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};addEventListener('scroll',f,{passive:true});f()})()</script></body></html>
